@@ -1,0 +1,26 @@
+-- Show all books
+SELECT * FROM Books;
+
+-- Show all members
+SELECT * FROM Members;
+
+-- Show all issued books
+SELECT * FROM IssueBooks;
+
+-- Show member name and borrowed book name
+SELECT
+    m.Name,
+    b.Title,
+    i.IssueDate,
+    i.ReturnDate
+FROM IssueBooks i
+JOIN Members m ON i.MemberID = m.MemberID
+JOIN Books b ON i.BookID = b.BookID;
+
+-- Count total books
+SELECT COUNT(*) AS TotalBooks
+FROM Books;
+
+-- Count total members
+SELECT COUNT(*) AS TotalMembers
+FROM Members;

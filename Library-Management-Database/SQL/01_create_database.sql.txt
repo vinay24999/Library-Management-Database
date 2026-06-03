@@ -1,0 +1,5 @@
+-- Create Database
+CREATE DATABASE LibraryManagement;
+
+-- Use Database
+USE LibraryManagement;

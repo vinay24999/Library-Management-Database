@@ -1,0 +1,21 @@
+-- Insert Books Data
+
+INSERT INTO Books VALUES
+(1,'Java Programming','James Gosling','Programming',10),
+(2,'Database Systems','Elmasri','Database',8),
+(3,'Python Basics','Guido van Rossum','Programming',12),
+(4,'C Programming','Dennis Ritchie','Programming',5),
+(5,'Data Structures','Narasimha Karumanchi','CS',7);
+
+-- Insert Members Data
+
+INSERT INTO Members VALUES
+(101,'Ravi Kumar','ravi@gmail.com','9876543210'),
+(102,'Priya Sharma','priya@gmail.com','9876543211'),
+(103,'Arjun Reddy','arjun@gmail.com','9876543212');
+
+-- Insert Issued Books Data
+
+INSERT INTO IssueBooks VALUES
+(1,101,1,'2026-06-01','2026-06-15'),
+(2,102,2,'2026-06-02','2026-06-16');
